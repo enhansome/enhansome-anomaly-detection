@@ -302,7 +302,7 @@
                 "open_issues": 10,
                 "owner": "rohban-lab",
                 "repo": "Knowledge_Distillation_AD",
-                "stars": 92,
+                "stars": 93,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:31:20.409Z"
@@ -679,7 +679,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:18:41.732Z",
+    "last_updated": "2026-11-29T16:26:17.442Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome anomaly detection resources",
@@ -691,7 +691,7 @@
       "open_issues": 10,
       "owner": "hoya012",
       "repo": "awesome-anomaly-detection",
-      "stars": 2925,
+      "stars": 2926,
       "topics": [
         "anomaly",
         "anomaly-detection",
