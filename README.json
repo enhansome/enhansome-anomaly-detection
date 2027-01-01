@@ -19,7 +19,7 @@
             "open_issues": 3,
             "owner": "Stream-AD",
             "repo": "MIDAS",
-            "stars": 779,
+            "stars": 780,
             "topics": [
               "aaai2020",
               "anomaly-detection",
@@ -46,7 +46,7 @@
             "open_issues": 13,
             "owner": "KDD-OpenSource",
             "repo": "DeepADoTS",
-            "stars": 601,
+            "stars": 600,
             "topics": [
               "anomaly-detection",
               "deep-learning",
@@ -80,7 +80,7 @@
             "open_issues": 43,
             "owner": "tianyu0207",
             "repo": "RTFM",
-            "stars": 354,
+            "stars": 355,
             "topics": [
               "anomaly-detection",
               "deep-learning",
@@ -164,7 +164,7 @@
                 "open_issues": 3,
                 "owner": "hendrycks",
                 "repo": "ss-ood",
-                "stars": 269,
+                "stars": 268,
                 "topics": [
                   "ml-safety",
                   "out-of-distribution-detection",
@@ -192,7 +192,7 @@
                 "open_issues": 0,
                 "owner": "khalooei",
                 "repo": "ALOCC-CVPR2018",
-                "stars": 226,
+                "stars": 225,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:31:20.409Z"
@@ -302,7 +302,7 @@
                 "open_issues": 10,
                 "owner": "rohban-lab",
                 "repo": "Knowledge_Distillation_AD",
-                "stars": 93,
+                "stars": 92,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:31:20.409Z"
@@ -330,27 +330,6 @@
                   "deep-learning",
                   "one-class-classification"
                 ]
-              },
-              "first_seen": "2026-08-28T19:31:20.409Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Effective End-to-end Unsupervised Outlier Detection via Inlier Priority of Discriminative Network | [NeurIPS' 19] |",
-              "description": "demonzyj56/E3Outlier",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "E3Outlier: Effective End-to-end Unsupervised Outlier Detection",
-                "homepage": "https://papers.nips.cc/paper/8830-effective-end-to-end-unsupervised-outlier-detection-via-inlier-priority-of-discriminative-network",
-                "id": 206226341,
-                "language": "Python",
-                "license": "MIT",
-                "last_commit": "2022-07-13T15:12:02Z",
-                "open_issues": 1,
-                "owner": "demonzyj56",
-                "repo": "E3Outlier",
-                "stars": 45,
-                "topics": []
               },
               "first_seen": "2026-08-28T19:31:20.409Z"
             },
@@ -679,7 +658,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T09:17:51.853Z",
+    "last_updated": "2027-01-01T15:59:26.589Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome anomaly detection resources",
@@ -691,7 +670,7 @@
       "open_issues": 10,
       "owner": "hoya012",
       "repo": "awesome-anomaly-detection",
-      "stars": 2925,
+      "stars": 2930,
       "topics": [
         "anomaly",
         "anomaly-detection",
